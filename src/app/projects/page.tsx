@@ -9,7 +9,7 @@ import ProjectCard from "@/components/projects/ProjectCard";
 import { groups, projects } from "@/content/projects";
 
 const pageUrl = "https://byhamdi.com/projects";
-const description = "Everything Hamdi Mohamud has built with AI: apps she's building, finished projects, free tools and earlier builds, with links to try them, read the code or watch the build.";
+const description = "Everything Hamdi Mohamud has built with AI: active products, finished projects, free tools and earlier builds, with links to try them, read the code or watch the build.";
 
 export const metadata: Metadata = {
   title: "Everything I've Built",
@@ -37,7 +37,7 @@ export default function ProjectsPage() {
               <AccentText before="Everything I've " accent="built" after="." color="orange" />
             </h1>
             <p className="m-0 max-w-[52ch] text-[clamp(17px,1.5vw,20px)] leading-[1.5] font-medium text-bh-body">
-              Apps I&apos;m building, finished projects, free tools and earlier builds. Try them, read the code, or watch me build them on YouTube.
+              Active products, finished projects, free tools and earlier builds. Try them, read the code, or watch me build them on YouTube.
             </p>
             <nav aria-label="Project groups" className="flex flex-wrap gap-2 pt-2">
               {visibleGroups.map((g) => (
