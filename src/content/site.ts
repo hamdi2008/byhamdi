@@ -5,7 +5,7 @@ export const brand = {
   name: "By Hamdi",
   wordmarkPrefix: "By",
   wordmarkName: "Hamdi",
-  description: "A one-person studio building useful AI-powered products in Minnesota.",
+  description: "Hamdi Mohamud builds useful AI-powered products and shares how on YouTube.",
 };
 
 export const taglineWords = [
@@ -17,8 +17,8 @@ export const taglineWords = [
 export const contact = { email: "hello@byhamdi.com", ctaLabel: "Contact" };
 export const nav = {
   links: [
-    { label: "Products", href: "/#bh-products" },
-    { label: "AI Sessions", href: "/ai-sessions" },
+    { label: "Projects", href: "/projects" },
+    { label: "YouTube", href: "https://www.youtube.com/@HamdiMohamudOfficial" },
     { label: "About", href: "/#about" },
   ],
   contact: { label: "Contact", href: `mailto:${contact.email}` },
@@ -32,20 +32,16 @@ export const socials = {
   linkedin: "https://www.linkedin.com/in/hamdi-hassan-ai/",
 };
 
-export const productUrls = {
-  mnhalal: "https://mnhalal.com",
-  lifeinviews: "https://lifeinviews.com",
-};
-
 export const productLinks = [
-  { label: "MNHalal", href: productUrls.mnhalal },
-  { label: "Life in Views", href: productUrls.lifeinviews },
+  { label: "Hilal Season", href: "https://hamdi2008.github.io/ramadan-season/" },
+  { label: "MNHalal", href: "https://mnhalal.com" },
+  { label: "Life in Views", href: "https://lifeinviews.com" },
 ];
 
 export const footerNav = {
-  products: productLinks,
+  products: [...productLinks, { label: "All projects", href: "/projects" }],
   learn: [
-    { label: "AI Sessions with Hamdi", href: "/ai-sessions" },
+    { label: "AI Opportunities Board", href: "https://ai.hamdim.workers.dev" },
     { label: "YouTube", href: socials.youtube },
   ],
   follow: [
@@ -60,4 +56,4 @@ export const footerNav = {
   ],
 };
 
-export const footer = { description: "Building useful products. Sharing what I learn.", copyright: `© ${new Date().getFullYear()} By Hamdi`, madeIn: "Made in Minnesota" };
+export const footer = { description: "Building useful products with AI. Sharing how I do it.", copyright: `© ${new Date().getFullYear()} By Hamdi`, madeIn: "Made in Minnesota" };

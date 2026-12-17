@@ -6,6 +6,7 @@ import AccentText from "@/components/ui/AccentText";
 import Button from "@/components/ui/Button";
 import Eyebrow from "@/components/ui/Eyebrow";
 import { hero } from "@/content/home";
+import { productLinks } from "@/content/site";
 import { externalLinkProps } from "@/lib/links";
 
 export default function Hero() {
@@ -25,11 +26,12 @@ export default function Hero() {
       </motion.p>
       <motion.div initial="hidden" animate="visible" variants={item(0.26)} className="mt-[clamp(32px,4vw,48px)] flex w-full flex-wrap justify-center gap-3">
         <Button href={hero.primaryCta.href} label={hero.primaryCta.label} size="hero" className="max-w-[330px] flex-[1_1_260px]" />
+        <Button href={hero.secondaryCta.href} label={hero.secondaryCta.label} variant="secondary" size="hero" className="max-w-[330px] flex-[1_1_220px]" />
       </motion.div>
       <motion.div initial="hidden" animate="visible" variants={item(0.4)} className="mt-[clamp(40px,6vw,80px)] flex flex-col items-center gap-3.5">
         <Eyebrow>{hero.products.eyebrow}</Eyebrow>
         <div className="flex flex-wrap justify-center gap-2">
-          {hero.products.links.map((link) => (
+          {productLinks.map((link) => (
             <Link
               key={link.href}
               href={link.href}

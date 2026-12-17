@@ -4,6 +4,7 @@ import Link from "next/link";
 import { useEffect, useRef, useState } from "react";
 import Wordmark from "@/components/ui/Wordmark";
 import { nav } from "@/content/site";
+import { externalLinkProps } from "@/lib/links";
 
 /** Sticky site nav. Inline links at ≥900px; a "Menu" sheet below that. */
 export default function Nav() {
@@ -32,7 +33,7 @@ export default function Nav() {
         <Wordmark size="nav" />
         <div className="flex items-center gap-[34px]">
           {nav.links.map((link) => (
-            <Link key={link.href} href={link.href} className="py-2.5 text-[15px] font-semibold text-bh-body no-underline transition-colors duration-200 hover:text-bh-orange">
+            <Link key={link.href} href={link.href} {...externalLinkProps(link.href)} className="py-2.5 text-[15px] font-semibold text-bh-body no-underline transition-colors duration-200 hover:text-bh-orange">
               {link.label}
             </Link>
           ))}
@@ -61,9 +62,9 @@ export default function Nav() {
         {open && (
           <div id="mobile-menu" ref={menuRef} className="flex flex-col border-t border-bh-hairline px-5 pt-1 pb-[18px]">
             {nav.links.map((link) => (
-              <Link key={link.href} href={link.href} onClick={close} className="flex min-h-[52px] items-center justify-between border-b border-bh-hairline text-lg font-semibold text-bh-ink-purple no-underline">
+              <Link key={link.href} href={link.href} {...externalLinkProps(link.href)} onClick={close} className="flex min-h-[52px] items-center justify-between border-b border-bh-hairline text-lg font-semibold text-bh-ink-purple no-underline">
                 {link.label}
-                <span aria-hidden="true" className="font-mono-bh text-[13px] text-bh-muted">{link.href.startsWith("/#") ? "↓" : "→"}</span>
+                <span aria-hidden="true" className="font-mono-bh text-[13px] text-bh-muted">{link.href.startsWith("/#") ? "↓" : link.href.startsWith("http") ? "↗" : "→"}</span>
               </Link>
             ))}
             <Link href={nav.contact.href} onClick={close} className="mt-4 flex min-h-12 items-center justify-center gap-2.5 rounded-full bg-bh-ink-purple text-base font-bold text-bh-bg no-underline">
