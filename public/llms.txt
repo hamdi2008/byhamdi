@@ -1,6 +1,6 @@
 # By Hamdi
 
-> By Hamdi is the one-person AI product studio of Hamdi Mohamud Hassan, based in Minnesota. Hamdi builds useful AI-powered products and offers personalized, hands-on AI Sessions.
+> By Hamdi is the one-person AI product studio of Hamdi Mohamud Hassan, based in Minnesota. Hamdi builds useful AI-powered products and shares how she builds them on YouTube.
 
 Canonical website: https://byhamdi.com
 
@@ -15,56 +15,38 @@ Profiles:
 - YouTube: https://www.youtube.com/@HamdiMohamudOfficial
 - Instagram: https://www.instagram.com/hamdimohamud_
 
-## Services
+## Projects
 
-### AI Sessions with Hamdi
+Full list with status, links and code: https://byhamdi.com/projects
 
-Learn to use AI for something you actually want to do. Whether someone wants to build their own website, improve their resume, create better content, improve their YouTube videos, automate repetitive tasks, or solve a specific problem, Hamdi guides them through using AI and the right tools so they can do it themselves.
+### What Hamdi is building
+- Hilal Season: prepare for Ramadan in Rajab and Sha'ban and keep what you built after Eid. https://hamdi2008.github.io/ramadan-season/
+- MNHalal: find halal restaurants, markets, bakeries, caterers and more across Minnesota. https://mnhalal.com
+- Life in Views: plan your life across Today, Week, Month, Year and Long-Term views, track progress and get recaps. https://lifeinviews.com
 
-How it works:
-1. Tell Hamdi what you want to learn or accomplish.
-2. Hamdi reviews the request and you agree on a learning goal.
-3. You work on it through personalized, hands-on sessions.
-4. You practice using the tools yourself so you can apply what you've learned independently.
+### Also built (live, finished)
+- MN Somalis: facts about Somali Minnesotans from public data. https://mnsomalis.com
+- Spelling App: ten words a day, read aloud. https://hamdi2008.github.io/spelling-app/
 
-Learning approach: I show you, we do it together, you do it yourself.
+### Free tools
+- AI Opportunities Board: free AI courses, hands-on practice and open AI opportunities. https://ai.hamdim.workers.dev
+- Halal Investing Resources: the tools from Hamdi's free Halal Investing for Beginners course.
 
-Session options (both personalized and beginner-friendly):
-- Single AI Session: $50 USD. One 60-minute session, personalized and one-on-one, for a focused task or learning goal.
-- 4-Week AI Learning: $175 USD. Four 60-minute sessions, one session per week, for larger projects or learning goals requiring practice over time. A one-time four-week package, not a recurring subscription.
+### Earlier builds (retired)
+- Fursah House, MNMuslim.
 
-- Provider: Hamdi Mohamud Hassan / By Hamdi
-- Service page: https://byhamdi.com/ai-sessions
-- Structured service API: https://byhamdi.com/api/v1/services/ai-sessions
-- Request form: https://forms.gle/vhJnhreD4BKoeE1U9
-- Request process: Customers submit a request first. Hamdi reviews the goal and contacts the customer to discuss the next steps. No payment is required to submit. There is no online checkout or instant scheduling.
+## YouTube
 
-## Products
-
-### Life in Views
-A personal life-planning app for organizing priorities across Today, Week, Month, Year, and Long-Term views, with measurements and recaps.
-https://lifeinviews.com
-
-### MNHalal
-A directory for finding halal restaurants, cafes, bakeries, markets, food trucks, and other halal food options in Minnesota.
-https://www.mnhalal.com/
+Hamdi builds on camera: https://www.youtube.com/@HamdiMohamudOfficial
 
 ## Domains for sale
 
 Hamdi is selling a few domains: https://byhamdi.com/domains
 - Community domains (mnsomali.com, mnsomalis.com, mnmuslim.com) are sold only through that page, by email offer, to buyers who will use them to serve the Minnesota Somali and Muslim community.
 
-## Agent and API access
-
-For AI Sessions with Hamdi information, use:
-https://byhamdi.com/api/v1/services/ai-sessions
-
-For a person who explicitly wants to request an AI Session, use:
-https://forms.gle/vhJnhreD4BKoeE1U9
-
 ## Contact
 
-For general contact with Hamdi Mohamud Hassan / By Hamdi, email hello@byhamdi.com. To request an AI Session, use the form above.
+Email hello@byhamdi.com. Hamdi does not currently offer paid sessions or services.
 
 ## Source guidance
 

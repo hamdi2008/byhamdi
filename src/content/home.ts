@@ -1,30 +1,42 @@
-// Homepage copy — source of truth for section content.
-import { aiSessions } from "./ai-sessions";
-import { productLinks, productUrls } from "./site";
+// Homepage copy — source of truth for section content. Projects themselves live in ./projects.
+import { socials } from "./site";
 
 export const hero = {
   headline: { before: "Building ", accent: "useful", after: " AI-powered products." },
-  supporting: "I build products, share what I learn, and help others use AI to bring their own ideas to life.",
-  primaryCta: { label: "AI Sessions with Hamdi", href: "/ai-sessions" },
-  products: { eyebrow: "Products I've Built", links: productLinks },
+  supporting: "I build products with AI and share how I do it on YouTube, from the first idea to shipped.",
+  primaryCta: { label: "See everything I've built", href: "/projects" },
+  secondaryCta: { label: "Watch me build", href: socials.youtube },
+  products: { eyebrow: "What I'm building" },
 };
 
-export const services = {
-  eyebrow: aiSessions.name,
-  description: "Personalized, hands-on guidance to help you solve problems, create things, and learn to use AI independently.",
-  learnMore: { label: "Learn More", href: "/ai-sessions" },
+export const latest = {
+  eyebrow: "Latest build",
+  note: "Built in 7 days for the Ramadan Buildathon, on camera.",
 };
 
-export type ProductId = "lifeinviews" | "mnhalal";
-export const productsSection = {
-  heading: { before: "Products I've ", accent: "Built", after: "" },
-  items: [
-    { id: "mnhalal" as ProductId, name: "MNHalal", description: "Discover halal restaurants, markets, caterers, food businesses, and more across Minnesota.", href: productUrls.mnhalal, accent: "orange" as const, medallionTint: "orange" as const },
-    { id: "lifeinviews" as ProductId, name: "Life in Views", description: "A personal operating system for organizing your priorities, tracking what matters, and reflecting on your progress.", href: productUrls.lifeinviews, accent: "purple" as const, medallionTint: "purple" as const },
-  ],
+export const building = {
+  heading: { before: "What I'm ", accent: "building", after: "" },
+  allLink: { label: "See all projects", href: "/projects" },
+};
+
+export const learn = {
+  eyebrow: "Learn with me, free",
+  headline: "Learn AI by watching me build.",
+  description: "Every project here is built on camera. Watch the whole process on YouTube, then start your own with the free AI Opportunities Board.",
+  primary: { label: "Free AI Opportunities Board", href: "https://ai.hamdim.workers.dev" },
+  secondary: { label: "YouTube channel", href: socials.youtube },
+  playlistsTitle: "Start with a playlist",
+};
+
+export const log = {
+  eyebrow: "Build log",
+  heading: { before: "One build at a ", accent: "time", after: "." },
 };
 
 export const about = {
-  eyebrow: "About", heading: "Hi, I'm Hamdi", lead: { before: "I build ", accent: "useful", after: " digital products, experiment with new tools, and share what I learn along the way." },
-  paragraphs: ["I'm a self-taught builder who believes you don't have to know everything before you start. I went from teaching myself to code and building websites to launching my own products, using AI and other tools to turn ideas into things people can actually use.", "Through By Hamdi, I share what I'm building and learning, while helping others use technology to solve problems and create things for themselves."],
+  eyebrow: "About", heading: "Hi, I'm Hamdi", lead: { before: "I build ", accent: "useful", after: " products with AI and share how I do it, in public." },
+  paragraphs: [
+    "I'm a self-taught builder. I started teaching myself to code in 2021 with small practice projects, and today I use AI to turn ideas into real products people can use.",
+    "I share the whole process on YouTube: the idea, the design, the build and the mistakes. If you're learning AI too, I hope watching helps you start your own.",
+  ],
 };

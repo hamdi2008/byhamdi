@@ -7,7 +7,7 @@ import "./globals.css";
 const siteUrl = "https://byhamdi.com";
 const title = "By Hamdi — Building useful AI-powered products.";
 const description =
-  "By Hamdi is the one-person AI product studio of Hamdi Mohamud Hassan, building useful AI-powered products in Minnesota. Build. Learn. Share.";
+  "By Hamdi is where Hamdi Mohamud Hassan shares the useful AI-powered products she builds, and how she builds them on YouTube. Build. Learn. Share.";
 
 const spaceGrotesk = Space_Grotesk({
   variable: "--font-space-grotesk",
@@ -39,7 +39,8 @@ export const metadata: Metadata = {
     "By Hamdi",
     "Hamdi Mohamud Hassan",
     "Hamdi Hassan",
-    "AI Sessions with Hamdi",
+    "Hilal Season",
+    "Life in Views",
     "AI product studio",
     "Minnesota AI",
     "MNHalal",

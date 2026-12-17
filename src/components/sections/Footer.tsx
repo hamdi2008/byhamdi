@@ -17,7 +17,7 @@ export default function Footer() {
             </div>
             <MonoTagline className="text-xs tracking-[.2em] text-bh-muted" />
           </div>
-          <FooterColumn title="Products" links={footerNav.products} />
+          <FooterColumn title="Projects" links={footerNav.products} />
           <FooterColumn title="Learn" links={footerNav.learn} />
           <FooterColumn title="Follow" links={footerNav.follow} />
           <FooterColumn title="Connect" links={footerNav.connect} />

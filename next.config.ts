@@ -1,13 +1,14 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
-  // Retired services. API URLs go to the new JSON endpoint so API clients still receive JSON.
+  // Retired pages. Old YouTube end cards still point to /ai-sessions, so send those visitors home.
   async redirects() {
     return [
-      { source: "/vibe-coding-help", destination: "/ai-sessions", permanent: true },
-      { source: "/business", destination: "/ai-sessions", permanent: true },
-      { source: "/api/v1/services/vibe-coding-help", destination: "/api/v1/services/ai-sessions", permanent: true },
-      { source: "/api/v1/services/digital-presence-ai-readiness", destination: "/api/v1/services/ai-sessions", permanent: true },
+      { source: "/ai-sessions", destination: "/", permanent: true },
+      { source: "/vibe-coding-help", destination: "/", permanent: true },
+      { source: "/business", destination: "/", permanent: true },
+      { source: "/products", destination: "/projects", permanent: true },
+      { source: "/api/v1/services/:path*", destination: "/", permanent: true },
     ];
   },
 };
