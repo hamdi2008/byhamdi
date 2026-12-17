@@ -6,7 +6,7 @@ export const hero = {
   supporting: "I build products with AI and share how I do it on YouTube, from the first idea to shipped.",
   primaryCta: { label: "See everything I've built", href: "/projects" },
   secondaryCta: { label: "Watch me build", href: socials.youtube },
-  products: { eyebrow: "What I'm building" },
+  products: { eyebrow: "Active products" },
 };
 
 export const latest = {
@@ -15,7 +15,7 @@ export const latest = {
 };
 
 export const building = {
-  heading: { before: "What I'm ", accent: "building", after: "" },
+  heading: { before: "Active ", accent: "products", after: "" },
   allLink: { label: "See all projects", href: "/projects" },
 };
 

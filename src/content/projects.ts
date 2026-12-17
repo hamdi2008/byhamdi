@@ -3,7 +3,8 @@
 // Images live in public/projects/ (1200×750 screenshots).
 
 export type ProjectGroup = "building" | "also-built" | "tools" | "earlier";
-export type ProjectStatus = "New" | "Building" | "Live" | "Retired";
+/** New = just shipped · Active = live and still improving · Complete = live and finished · Retired = offline. */
+export type ProjectStatus = "New" | "Active" | "Complete" | "Retired";
 
 export type Project = {
   id: string;
@@ -54,7 +55,7 @@ export const projects: Project[] = [
     name: "MNHalal",
     description: "Find halal restaurants, markets, bakeries, caterers and more across Minnesota.",
     group: "building",
-    status: "Building",
+    status: "Active",
     started: "May 2026",
     builtWith: "Claude Code · Next.js · Supabase",
     image: "/projects/mnhalal.webp",
@@ -65,7 +66,7 @@ export const projects: Project[] = [
     name: "Life in Views",
     description: "Plan your life across every area, track your progress, and see where you've been, from today to the long term.",
     group: "building",
-    status: "Building",
+    status: "Active",
     started: "Jul 2026",
     builtWith: "Claude Code · Next.js · Supabase",
     image: "/projects/life-in-views.webp",
@@ -76,7 +77,7 @@ export const projects: Project[] = [
     name: "MN Somalis",
     description: "Who Somali Minnesotans are: the facts, from public data. Free for the community.",
     group: "also-built",
-    status: "Live",
+    status: "Complete",
     started: "Jul 2026",
     builtWith: "Claude Code · Next.js",
     image: "/projects/mn-somalis.webp",
@@ -87,7 +88,7 @@ export const projects: Project[] = [
     name: "Spelling App",
     description: "Ten words a day, read aloud. Built start to finish on YouTube, and I still use it every day.",
     group: "also-built",
-    status: "Live",
+    status: "Complete",
     started: "Nov 2026",
     builtWith: "Claude Code · HTML · GitHub Pages",
     image: "/projects/spelling-app.webp",
@@ -98,7 +99,7 @@ export const projects: Project[] = [
     name: "AI Opportunities Board",
     description: "Learn AI, practice it, then apply: free courses, hands-on projects and AI opportunities open now.",
     group: "tools",
-    status: "Live",
+    status: "Active",
     started: "Dec 2026",
     builtWith: "Claude artifact · updated every week",
     image: "/projects/ai-board.webp",
@@ -109,7 +110,7 @@ export const projects: Project[] = [
     name: "Halal Investing Resources",
     description: "The tools I use to invest the halal way, in the same 4 steps as my free YouTube course.",
     group: "tools",
-    status: "Live",
+    status: "Complete",
     started: "Nov 2026",
     builtWith: "Claude artifact",
     image: "/projects/halal-investing.webp",
@@ -141,8 +142,8 @@ export const projects: Project[] = [
 ];
 
 export const groups: { id: ProjectGroup; title: string; accent: string; intro: string }[] = [
-  { id: "building", title: "What I'm ", accent: "building", intro: "The products I'm actively improving." },
-  { id: "also-built", title: "Also ", accent: "built", intro: "Finished and live. Still here for anyone who needs them." },
+  { id: "building", title: "Active ", accent: "products", intro: "Live, and I keep improving them." },
+  { id: "also-built", title: "Also ", accent: "built", intro: "Finished and still live, for anyone who needs them." },
   { id: "tools", title: "Free ", accent: "tools", intro: "Smaller things I made with AI and keep up to date." },
   { id: "earlier", title: "Earlier ", accent: "builds", intro: "Retired projects. Each one taught me something I use today." },
 ];

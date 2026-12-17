@@ -19,12 +19,12 @@ Profiles:
 
 Full list with status, links and code: https://byhamdi.com/projects
 
-### What Hamdi is building
+### Active products (live, still improving)
 - Hilal Season: prepare for Ramadan in Rajab and Sha'ban and keep what you built after Eid. https://hamdi2008.github.io/ramadan-season/
 - MNHalal: find halal restaurants, markets, bakeries, caterers and more across Minnesota. https://mnhalal.com
 - Life in Views: plan your life across Today, Week, Month, Year and Long-Term views, track progress and get recaps. https://lifeinviews.com
 
-### Also built (live, finished)
+### Also built (complete, still live)
 - MN Somalis: facts about Somali Minnesotans from public data. https://mnsomalis.com
 - Spelling App: ten words a day, read aloud. https://hamdi2008.github.io/spelling-app/
 

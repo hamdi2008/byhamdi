@@ -5,8 +5,8 @@ import { externalLinkProps } from "@/lib/links";
 
 const statusTone: Record<ProjectStatus, string> = {
   New: "bg-bh-cta text-white",
-  Building: "bg-[#ece4f7] text-bh-purple",
-  Live: "bg-[#e3efe4] text-[#2f6b3a]",
+  Active: "bg-[#e3efe4] text-[#2f6b3a]",
+  Complete: "bg-[#ece4f7] text-bh-purple",
   Retired: "bg-[#ece6da] text-bh-muted",
 };
 
