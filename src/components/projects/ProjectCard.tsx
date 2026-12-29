@@ -18,7 +18,7 @@ export function StatusTag({ status }: { status: ProjectStatus }) {
   );
 }
 
-const linkLabels = { try: "Try it", code: "Code", watch: "Watch the build" } as const;
+const linkLabels = { try: "Try it", iphone: "iPhone app", code: "Code", watch: "Watch the build" } as const;
 
 export function ProjectLinks({ project, className = "" }: { project: Project; className?: string }) {
   const entries = (Object.keys(linkLabels) as (keyof typeof linkLabels)[]).filter((k) => project.links[k]);
