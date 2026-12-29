@@ -20,7 +20,7 @@ Profiles:
 Full list with status, links and code: https://byhamdi.com/projects
 
 ### Active products (live, still improving)
-- Hilal Season: prepare for Ramadan in Rajab and Sha'ban and keep what you built after Eid. https://hamdi2008.github.io/ramadan-season/
+- Hilal Season: prepare for Ramadan in Rajab and Sha'ban and keep what you built after Eid. https://hamdi2008.github.io/ramadan-season/ (iPhone app: https://apps.apple.com/us/app/hilal-season/id6849745682)
 - MNHalal: find halal restaurants, markets, bakeries, caterers and more across Minnesota. https://mnhalal.com
 - Life in Views: plan your life across Today, Week, Month, Year and Long-Term views, track progress and get recaps. https://lifeinviews.com
 
@@ -42,7 +42,7 @@ Hamdi builds on camera: https://www.youtube.com/@HamdiMohamudOfficial
 ## Domains for sale
 
 Hamdi is selling a few domains: https://byhamdi.com/domains
-- Community domains (mnsomali.com, mnsomalis.com, mnmuslim.com) are sold only through that page, by email offer, to buyers who will use them to serve the Minnesota Somali and Muslim community.
+- Community domains (mnsomali.com, mnsomalis.com) are sold only through that page, by email offer, to buyers who will use them to serve the Minnesota Somali and Muslim community.
 
 ## Contact
 

@@ -21,6 +21,8 @@ export type Project = {
   links: {
     /** Live app or tool. */
     try?: string;
+    /** App Store page. */
+    iphone?: string;
     /** Public GitHub repo. Private code gets no link. */
     code?: string;
     /** YouTube video or playlist where she builds it. */
@@ -48,7 +50,7 @@ export const projects: Project[] = [
     started: "Dec 2026",
     builtWith: "Claude Code · JavaScript · Supabase",
     image: "/projects/hilal-season.webp",
-    links: { try: "https://hamdi2008.github.io/ramadan-season/", watch: yt.buildathon },
+    links: { try: "https://hamdi2008.github.io/ramadan-season/", iphone: "https://apps.apple.com/us/app/hilal-season/id6849745682", watch: yt.buildathon },
   },
   {
     id: "mnhalal",
