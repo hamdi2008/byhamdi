@@ -21,7 +21,6 @@ export const domainsPage = {
 export const communityDomains: DomainListing[] = [
   { name: "mnsomali.com", blurb: "A clear, local name for a Minnesota Somali business, directory, media outlet, or organization." },
   { name: "mnsomalis.com", blurb: "A community name for Somali Minnesotans: news, events, resources, or a gathering place online." },
-  { name: "mnmuslim.com", blurb: "A short, memorable name for a Minnesota Muslim organization, directory, or community resource." },
 ];
 
 export const offerSteps = [

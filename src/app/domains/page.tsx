@@ -12,7 +12,7 @@ const pageUrl = domainsPage.url;
 
 export const metadata: Metadata = {
   title: domainsPage.name,
-  description: `${domainsPage.headline} Community domains mnsomali.com, mnsomalis.com and mnmuslim.com, sold only to buyers who will serve the community.`,
+  description: `${domainsPage.headline} Community domains mnsomali.com and mnsomalis.com, sold only to buyers who will serve the community.`,
   alternates: { canonical: pageUrl },
   openGraph: {
     title: `${domainsPage.name} — By Hamdi`,
