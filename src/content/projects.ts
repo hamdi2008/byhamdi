@@ -60,7 +60,7 @@ export const projects: Project[] = [
     status: "Active",
     started: "May 2026",
     builtWith: "Claude Code · Next.js · Supabase",
-    image: "/projects/mnhalal.webp",
+    image: "/projects/mnhalal-new.webp",
     links: { try: "https://mnhalal.com" },
   },
   {
