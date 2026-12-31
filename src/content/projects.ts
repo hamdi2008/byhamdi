@@ -42,6 +42,17 @@ const yt = {
 
 export const projects: Project[] = [
   {
+    id: "mnmuslim",
+    name: "MNMuslim",
+    description: "Find what you need as a Muslim in Minnesota, near you: masajid, events, halal food, and what's planned for Ramadan.",
+    group: "building",
+    status: "New",
+    started: "Dec 2026",
+    builtWith: "Claude Code · Next.js · Supabase",
+    image: "/projects/mnmuslim-new.webp",
+    links: { try: "https://mnmuslim.com" },
+  },
+  {
     id: "hilal-season",
     name: "Hilal Season",
     description: "Prepare for Ramadan in Rajab and Sha'ban, give it your best, and keep what you built after Eid.",
@@ -130,17 +141,6 @@ export const projects: Project[] = [
     image: "/projects/fursah-house.webp",
     links: { code: "https://github.com/hamdi2008/Fursah-House" },
   },
-  {
-    id: "mnmuslim",
-    name: "MNMuslim",
-    description: "A digital home for Muslims in Minnesota: Muslim-owned businesses and services, and community events.",
-    group: "earlier",
-    status: "Retired",
-    started: "Jun 2026",
-    builtWith: "Next.js · Supabase",
-    image: "/projects/mnmuslim.webp",
-    links: {},
-  },
 ];
 
 export const groups: { id: ProjectGroup; title: string; accent: string; intro: string }[] = [
@@ -150,7 +150,7 @@ export const groups: { id: ProjectGroup; title: string; accent: string; intro: s
   { id: "earlier", title: "Earlier ", accent: "builds", intro: "Retired projects. Each one taught me something I use today." },
 ];
 
-export const latestBuild = projects.find((p) => p.id === "hilal-season")!;
+export const latestBuild = projects.find((p) => p.id === "mnmuslim")!;
 export const buildingNow = projects.filter((p) => p.group === "building" && p.id !== latestBuild.id);
 export const youtubePlaylists = [
   { label: "Ramadan Buildathon: 7 days of building with Claude", href: yt.buildathon },

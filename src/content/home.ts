@@ -11,7 +11,7 @@ export const hero = {
 
 export const latest = {
   eyebrow: "Latest build",
-  note: "Built in 7 days for the Ramadan Buildathon, on camera.",
+  note: "Rebuilt from scratch, with a new design. Anyone can add an event, a class or a business.",
 };
 
 export const building = {

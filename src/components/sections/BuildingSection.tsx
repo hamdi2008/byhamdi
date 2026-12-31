@@ -16,7 +16,7 @@ export default function BuildingSection() {
           {building.allLink.label} →
         </TextLink>
       </div>
-      <div className="grid grid-cols-1 gap-[clamp(16px,2vw,28px)] md:grid-cols-2">
+      <div className={`grid grid-cols-1 gap-[clamp(16px,2vw,28px)] ${buildingNow.length % 3 === 0 ? "lg:grid-cols-3" : "md:grid-cols-2"}`}>
         {buildingNow.map((p) => (
           <ProjectCard key={p.id} project={p} />
         ))}

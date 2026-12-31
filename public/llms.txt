@@ -20,6 +20,7 @@ Profiles:
 Full list with status, links and code: https://byhamdi.com/projects
 
 ### Active products (live, still improving)
+- MNMuslim: find what you need as a Muslim in Minnesota, near you: masajid, events, halal food and what is planned for Ramadan. https://mnmuslim.com
 - Hilal Season: prepare for Ramadan in Rajab and Sha'ban and keep what you built after Eid. https://hamdi2008.github.io/ramadan-season/ (iPhone app: https://apps.apple.com/us/app/hilal-season/id6849745682)
 - MNHalal: find halal restaurants, markets, bakeries, caterers and more across Minnesota. https://mnhalal.com
 - Life in Views: plan your life across Today, Week, Month, Year and Long-Term views, track progress and get recaps. https://lifeinviews.com
@@ -33,7 +34,7 @@ Full list with status, links and code: https://byhamdi.com/projects
 - Halal Investing Resources: the tools from Hamdi's free Halal Investing for Beginners course.
 
 ### Earlier builds (retired)
-- Fursah House, MNMuslim.
+- Fursah House.
 
 ## YouTube
 
