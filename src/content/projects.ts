@@ -28,6 +28,8 @@ export type Project = {
     /** YouTube video or playlist where she builds it. */
     watch?: string;
   };
+  /** What's inside, for products with several parts. */
+  features?: { name: string; text: string }[];
   /** Label for the YouTube link, if not "Watch the build". */
   watchLabel?: string;
 };
@@ -44,7 +46,16 @@ export const projects: Project[] = [
   {
     id: "mnmuslim",
     name: "MNMuslim",
-    description: "Find what you need as a Muslim in Minnesota, near you: masajid, events, halal food, and what's planned for Ramadan.",
+    description: "Find what you need as a Muslim in Minnesota, near you, without having to ask around.",
+    features: [
+      { name: "Eat", text: "Halal restaurants, groceries, sweets and catering" },
+      { name: "Pray", text: "Masajid near you, with Jumu'ah times" },
+      { name: "Events", text: "Lectures, sisters' events, bazaars and fundraisers" },
+      { name: "Learn", text: "Classes and schools" },
+      { name: "Shop", text: "Shops, services and home businesses" },
+      { name: "Support", text: "Give help, or get help" },
+      { name: "Ramadan", text: "A calendar of what's planned across Minnesota" },
+    ],
     group: "building",
     status: "New",
     started: "Dec 2026",

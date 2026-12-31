@@ -42,6 +42,20 @@ export function ProjectLinks({ project, className = "" }: { project: Project; cl
   );
 }
 
+/** What's inside a product with several parts, one short line each. */
+export function ProjectFeatures({ project }: { project: Project }) {
+  if (!project.features) return null;
+  return (
+    <ul className="m-0 flex list-none flex-col gap-2 p-0">
+      {project.features.map((f) => (
+        <li key={f.name} className="text-[15px] leading-[1.45] font-medium text-bh-body">
+          <strong className="font-bold text-bh-ink-purple">{f.name}:</strong> {f.text}
+        </li>
+      ))}
+    </ul>
+  );
+}
+
 /** A project tile: screenshot, status, name, one line, what it's made with, and its links. */
 export default function ProjectCard({ project, priority = false }: { project: Project; priority?: boolean }) {
   const retired = project.status === "Retired";
@@ -64,6 +78,9 @@ export default function ProjectCard({ project, priority = false }: { project: Pr
         </div>
         <h3 className="m-0 text-[clamp(24px,2.4vw,30px)] leading-none font-bold tracking-[-.04em]">{project.name}</h3>
         <p className="m-0 max-w-[46ch] text-base leading-[1.55] font-medium text-bh-body">{project.description}</p>
+        {project.features && (
+          <p className="m-0 text-[15px] leading-[1.45] font-bold text-bh-ink-purple">{project.features.map((f) => f.name).join(" · ")}</p>
+        )}
         <p className="font-mono-bh m-0 text-[11.5px] tracking-[.04em] text-bh-muted">{project.builtWith}</p>
         <ProjectLinks project={project} className="mt-auto pt-3" />
       </div>

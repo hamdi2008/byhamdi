@@ -11,7 +11,7 @@ export const hero = {
 
 export const latest = {
   eyebrow: "Latest build",
-  note: "Rebuilt from scratch, with a new design. Anyone can add an event, a class or a business.",
+  note: "Anyone can add their masjid, event, class or business. It's free, with no account needed.",
 };
 
 export const building = {

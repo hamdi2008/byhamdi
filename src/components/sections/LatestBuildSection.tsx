@@ -1,7 +1,7 @@
 import Image from "next/image";
 import Eyebrow from "@/components/ui/Eyebrow";
 import Section from "@/components/ui/Section";
-import { ProjectLinks, StatusTag } from "@/components/projects/ProjectCard";
+import { ProjectFeatures, ProjectLinks, StatusTag } from "@/components/projects/ProjectCard";
 import { latest } from "@/content/home";
 import { latestBuild } from "@/content/projects";
 
@@ -21,6 +21,7 @@ export default function LatestBuildSection() {
           </div>
           <h2 className="m-0 text-[clamp(40px,5.4vw,72px)] leading-[.94] font-bold tracking-[-.05em]">{p.name}</h2>
           <p className="m-0 max-w-[36ch] text-[clamp(18px,1.6vw,22px)] leading-[1.45] font-medium tracking-[-.01em] text-bh-ink-purple">{p.description}</p>
+          <ProjectFeatures project={p} />
           <p className="m-0 text-base leading-[1.55] font-medium text-bh-body">{latest.note}</p>
           <p className="font-mono-bh m-0 text-[11.5px] tracking-[.04em] text-bh-muted">
             {p.started} · {p.builtWith}
