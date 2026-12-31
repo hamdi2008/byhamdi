@@ -33,6 +33,7 @@ export const socials = {
 };
 
 export const productLinks = [
+  { label: "MNMuslim", href: "https://mnmuslim.com" },
   { label: "Hilal Season", href: "https://hamdi2008.github.io/ramadan-season/" },
   { label: "MNHalal", href: "https://mnhalal.com" },
   { label: "Life in Views", href: "https://lifeinviews.com" },

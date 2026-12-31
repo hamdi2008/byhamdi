@@ -11,7 +11,7 @@ export const hero = {
 
 export const latest = {
   eyebrow: "Latest build",
-  note: "Built in 7 days for the Ramadan Buildathon, on camera.",
+  note: "Anyone can add their masjid, event, class or business. It's free, with no account needed.",
 };
 
 export const building = {

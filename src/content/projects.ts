@@ -28,6 +28,8 @@ export type Project = {
     /** YouTube video or playlist where she builds it. */
     watch?: string;
   };
+  /** What's inside, for products with several parts. */
+  features?: { name: string; text: string }[];
   /** Label for the YouTube link, if not "Watch the build". */
   watchLabel?: string;
 };
@@ -41,6 +43,26 @@ const yt = {
 };
 
 export const projects: Project[] = [
+  {
+    id: "mnmuslim",
+    name: "MNMuslim",
+    description: "Find what you need as a Muslim in Minnesota, near you, without having to ask around.",
+    features: [
+      { name: "Eat", text: "Halal restaurants, groceries, sweets and catering" },
+      { name: "Pray", text: "Masajid near you, with Jumu'ah times" },
+      { name: "Events", text: "Lectures, sisters' events, bazaars and fundraisers" },
+      { name: "Learn", text: "Classes and schools" },
+      { name: "Shop", text: "Shops, services and home businesses" },
+      { name: "Support", text: "Give help, or get help" },
+      { name: "Ramadan", text: "A calendar of what's planned across Minnesota" },
+    ],
+    group: "building",
+    status: "New",
+    started: "Dec 2026",
+    builtWith: "Claude Code · Next.js · Supabase",
+    image: "/projects/mnmuslim-new.webp",
+    links: { try: "https://mnmuslim.com" },
+  },
   {
     id: "hilal-season",
     name: "Hilal Season",
@@ -130,17 +152,6 @@ export const projects: Project[] = [
     image: "/projects/fursah-house.webp",
     links: { code: "https://github.com/hamdi2008/Fursah-House" },
   },
-  {
-    id: "mnmuslim",
-    name: "MNMuslim",
-    description: "A digital home for Muslims in Minnesota: Muslim-owned businesses and services, and community events.",
-    group: "earlier",
-    status: "Retired",
-    started: "Jun 2026",
-    builtWith: "Next.js · Supabase",
-    image: "/projects/mnmuslim.webp",
-    links: {},
-  },
 ];
 
 export const groups: { id: ProjectGroup; title: string; accent: string; intro: string }[] = [
@@ -150,7 +161,7 @@ export const groups: { id: ProjectGroup; title: string; accent: string; intro: s
   { id: "earlier", title: "Earlier ", accent: "builds", intro: "Retired projects. Each one taught me something I use today." },
 ];
 
-export const latestBuild = projects.find((p) => p.id === "hilal-season")!;
+export const latestBuild = projects.find((p) => p.id === "mnmuslim")!;
 export const buildingNow = projects.filter((p) => p.group === "building" && p.id !== latestBuild.id);
 export const youtubePlaylists = [
   { label: "Ramadan Buildathon: 7 days of building with Claude", href: yt.buildathon },
