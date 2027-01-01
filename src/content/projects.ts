@@ -135,12 +135,12 @@ export const projects: Project[] = [
   {
     id: "ai-board",
     name: "AI Opportunities Board",
-    description: "Learn AI, practice it, then apply: free courses, hands-on projects and AI opportunities open now.",
+    description: "AI fellowships, internships, paid work and grants you can apply to now, plus free courses if you're new to AI.",
     group: "tools",
     status: "Active",
     started: "Dec 2026",
     builtWith: "Claude artifact · updated every week",
-    image: "/projects/ai-board.webp",
+    image: "/projects/ai-board-new.webp",
     links: { try: "https://ai.hamdim.workers.dev", watch: yt.aiBoardBuild },
   },
   {
