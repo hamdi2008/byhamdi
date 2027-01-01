@@ -45,13 +45,13 @@ export const footerNav = {
   learn: [
     { label: "Money Ban Guide", href: "https://claude.ai/artifact/8m1FMpedrYYviWHejthWvb" },
     { label: "AI Opportunities Board", href: "https://ai.hamdim.workers.dev" },
+    { label: "My Claude artifacts", href: socials.claude },
     { label: "YouTube", href: socials.youtube },
   ],
   follow: [
     { label: "X / Twitter", href: socials.x },
     { label: "Instagram", href: socials.instagram },
     { label: "GitHub", href: socials.github },
-    { label: "Claude", href: socials.claude },
   ],
   connect: [
     { label: "Email", href: `mailto:${contact.email}` },
