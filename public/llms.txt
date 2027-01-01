@@ -32,7 +32,7 @@ Full list with status, links and code: https://byhamdi.com/projects
 
 ### Free tools
 - Money Ban Guide: the December 30, 2026 US order banning money transfers to Somalia, explained in English and Somali. General information, not legal advice. https://claude.ai/artifact/8m1FMpedrYYviWHejthWvb
-- AI Opportunities Board: free AI courses, hands-on practice and open AI opportunities. https://ai.hamdim.workers.dev
+- AI Opportunities Board: open AI fellowships, internships, paid work and grants, updated every week, plus free AI courses. https://ai.hamdim.workers.dev
 - Halal Investing Resources: the tools from Hamdi's free Halal Investing for Beginners course.
 
 ### Earlier builds (retired)

@@ -15,6 +15,8 @@ export type Project = {
   status: ProjectStatus;
   /** When it was first built, shown as "Dec 2026". */
   started: string;
+  /** Day of that month, so the build log can order builds from the same month. */
+  startedDay?: number;
   /** Short "made with" line. */
   builtWith: string;
   image: string;
@@ -127,6 +129,7 @@ export const projects: Project[] = [
     group: "tools",
     status: "New",
     started: "Dec 2026",
+    startedDay: 31,
     builtWith: "Claude artifact",
     image: "/projects/money-ban-guide.webp",
     links: { try: "https://claude.ai/artifact/8m1FMpedrYYviWHejthWvb" },
@@ -135,12 +138,12 @@ export const projects: Project[] = [
   {
     id: "ai-board",
     name: "AI Opportunities Board",
-    description: "Learn AI, practice it, then apply: free courses, hands-on projects and AI opportunities open now.",
+    description: "AI fellowships, internships, paid work and grants you can apply to now, plus free courses if you're new to AI.",
     group: "tools",
     status: "Active",
     started: "Dec 2026",
     builtWith: "Claude artifact · updated every week",
-    image: "/projects/ai-board.webp",
+    image: "/projects/ai-board-new.webp",
     links: { try: "https://ai.hamdim.workers.dev", watch: yt.aiBoardBuild },
   },
   {
@@ -184,7 +187,8 @@ export const youtubePlaylists = [
 ];
 
 /** The build log: when each project started, newest first, plus where it began. */
-export const buildLog = [
-  ...projects.map((p) => ({ when: p.started, what: p.name, status: p.status, href: `/projects#${p.id}` })),
-].sort((a, b) => new Date(`1 ${b.when}`).getTime() - new Date(`1 ${a.when}`).getTime());
+const startDate = (p: Project) => new Date(`${p.startedDay ?? 1} ${p.started}`).getTime();
+export const buildLog = [...projects]
+  .sort((a, b) => startDate(b) - startDate(a))
+  .map((p) => ({ when: p.started, what: p.name, status: p.status, href: `/projects#${p.id}` }));
 export const buildLogStart = { when: "2021", what: "Started teaching myself to code: 50+ small practice projects" };
