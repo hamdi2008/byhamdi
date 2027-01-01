@@ -43,8 +43,6 @@ export const productLinks = [
 export const footerNav = {
   products: [...productLinks, { label: "All projects", href: "/projects" }],
   learn: [
-    { label: "Money Ban Guide", href: "https://claude.ai/artifact/8m1FMpedrYYviWHejthWvb" },
-    { label: "AI Opportunities Board", href: "https://ai.hamdim.workers.dev" },
     { label: "My Claude artifacts", href: socials.claude },
     { label: "YouTube", href: socials.youtube },
   ],
