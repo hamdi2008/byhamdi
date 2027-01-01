@@ -20,6 +20,10 @@ export function StatusTag({ status }: { status: ProjectStatus }) {
 
 const linkLabels = { try: "Try it", iphone: "iPhone app", code: "Code", watch: "Watch the build" } as const;
 
+function labelFor(project: Project, k: keyof typeof linkLabels) {
+  return (k === "watch" && project.watchLabel) || (k === "try" && project.tryLabel) || linkLabels[k];
+}
+
 export function ProjectLinks({ project, className = "" }: { project: Project; className?: string }) {
   const entries = (Object.keys(linkLabels) as (keyof typeof linkLabels)[]).filter((k) => project.links[k]);
   if (entries.length === 0) {
@@ -32,10 +36,10 @@ export function ProjectLinks({ project, className = "" }: { project: Project; cl
           key={k}
           href={project.links[k]!}
           {...externalLinkProps(project.links[k]!)}
-          aria-label={`${k === "watch" && project.watchLabel ? project.watchLabel : linkLabels[k]}: ${project.name}`}
+          aria-label={`${labelFor(project, k)}: ${project.name}`}
           className={`border-b-[1.5px] border-current pb-0.5 text-[15px] font-bold no-underline transition-colors duration-200 hover:text-bh-orange ${i === 0 ? "text-bh-orange-deep" : "text-bh-purple"}`}
         >
-          {k === "watch" && project.watchLabel ? project.watchLabel : linkLabels[k]} <span aria-hidden="true" className="font-mono-bh text-[12px]">↗</span>
+          {labelFor(project, k)} <span aria-hidden="true" className="font-mono-bh text-[12px]">↗</span>
         </Link>
       ))}
     </div>
