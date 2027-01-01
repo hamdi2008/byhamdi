@@ -30,6 +30,8 @@ export type Project = {
   };
   /** What's inside, for products with several parts. */
   features?: { name: string; text: string }[];
+  /** Label for the main link, if not "Try it". */
+  tryLabel?: string;
   /** Label for the YouTube link, if not "Watch the build". */
   watchLabel?: string;
 };
@@ -117,6 +119,18 @@ export const projects: Project[] = [
     builtWith: "Claude Code · HTML · GitHub Pages",
     image: "/projects/spelling-app.webp",
     links: { try: "https://hamdi2008.github.io/spelling-app/", code: "https://github.com/hamdi2008/spelling-app", watch: yt.season1 },
+  },
+  {
+    id: "money-ban-guide",
+    name: "Money Ban Guide",
+    description: "The US ban on sending money to Somalia, explained simply in English and Somali: what's blocked, what's allowed, and the official sources.",
+    group: "tools",
+    status: "New",
+    started: "Dec 2026",
+    builtWith: "Claude artifact",
+    image: "/projects/money-ban-guide.webp",
+    links: { try: "https://claude.ai/artifact/8m1FMpedrYYviWHejthWvb" },
+    tryLabel: "Read the guide",
   },
   {
     id: "ai-board",

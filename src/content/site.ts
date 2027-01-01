@@ -29,6 +29,7 @@ export const socials = {
   github: "https://github.com/hamdi2008",
   x: "https://x.com/hamdimahmuud",
   instagram: "https://www.instagram.com/hamdimohamud_",
+  claude: "https://claude.ai/u/hamdimohamud",
   linkedin: "https://www.linkedin.com/in/hamdi-hassan-ai/",
 };
 
@@ -42,6 +43,7 @@ export const productLinks = [
 export const footerNav = {
   products: [...productLinks, { label: "All projects", href: "/projects" }],
   learn: [
+    { label: "Money Ban Guide", href: "https://claude.ai/artifact/8m1FMpedrYYviWHejthWvb" },
     { label: "AI Opportunities Board", href: "https://ai.hamdim.workers.dev" },
     { label: "YouTube", href: socials.youtube },
   ],
@@ -49,6 +51,7 @@ export const footerNav = {
     { label: "X / Twitter", href: socials.x },
     { label: "Instagram", href: socials.instagram },
     { label: "GitHub", href: socials.github },
+    { label: "Claude", href: socials.claude },
   ],
   connect: [
     { label: "Email", href: `mailto:${contact.email}` },

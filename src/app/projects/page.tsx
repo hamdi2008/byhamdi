@@ -63,7 +63,7 @@ export default function ProjectsPage() {
               </h2>
               <p className="m-0 max-w-[52ch] text-[17px] leading-[1.55] font-medium text-bh-body">{g.intro}</p>
             </div>
-            <div className="grid grid-cols-1 gap-[clamp(16px,2vw,28px)] md:grid-cols-2">
+            <div className={`grid grid-cols-1 gap-[clamp(16px,2vw,28px)] md:grid-cols-2 ${projects.filter((p) => p.group === g.id).length % 3 === 0 ? "lg:grid-cols-3" : ""}`}>
               {projects
                 .filter((p) => p.group === g.id)
                 .map((p, j) => (
